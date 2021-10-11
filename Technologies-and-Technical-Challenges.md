@@ -1,5 +1,3 @@
-# Technologies and Technical Challenges
-
 ## Technologies
 
 ### Image hosting: AWS
