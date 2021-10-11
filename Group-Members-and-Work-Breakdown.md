@@ -1,5 +1,3 @@
-# Group Members and Work Breakdown
-
 Kent Zhang, Danny Feng, Jason Kim, Jon Zamora
 
 ## October 11
