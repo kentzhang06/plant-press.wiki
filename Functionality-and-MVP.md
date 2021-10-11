@@ -1,5 +1,3 @@
-# Functionality & MVP
-
 ## User Authentication (10/11)
 * Users can log in/sign up/log out
 
