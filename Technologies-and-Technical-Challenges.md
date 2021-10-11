@@ -5,7 +5,7 @@
 Image hosting: AWS
 
 Backend: MongoDB/Express
-We use MongoDB for storing our data for users and plants. In combination with express, we can access data through routing and express.js functions from our React frontend through HTTP requests and responses.
+MongoDB is used to store our data for users and plants. In combination with express, we can access data through routing and express.js functions from our React frontend through HTTP requests and responses.
 
 Frontend: React/Redux/Node.js
 React in combination with redux is our frontend framework, allowing us to dynamically change our project state along with simplifying our project into individual working frontend components that can be displayed.
