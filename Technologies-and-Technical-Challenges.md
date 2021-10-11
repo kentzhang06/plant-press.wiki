@@ -2,6 +2,10 @@
 
 ## Technologies
 
+We will need to:
+* Set up AWS for image services
+* Build a database for user profiles and plant profiles
+
 Image hosting: AWS
 
 Backend: MongoDB/Express
