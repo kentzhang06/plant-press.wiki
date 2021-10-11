@@ -20,3 +20,6 @@
 
 ## Bonus - Plant API for specific plant
 * API will return plant needs for a specific plant
+
+## Bonus - Plant charts
+* Charts will display plant growth over time
